@@ -1,0 +1,92 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center;
+}
+
+/* Navigation (Mobile First) */
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #eee;
+    padding: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* Desktop Navbar */
+@media (min-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
+    }
+}
+
+/* Image */
+img {
+    width: 300px;
+    border-radius: 20px; /* Change to 50px for even roll number */
+}
+
+/* Video */
+video {
+    width: 50vw;
+    padding: 100px;
+    background-color: purple; /* Blue/Green/Purple based on roll number */
+}
+
+/* Table */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 60%;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 10px;
+}
+
+/* Button */
+button {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkmagenta;
+}
+
+/* Grid (Desktop First) */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.grid div {
+    background: lightgray;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+/* Mobile Grid */
+@media (max-width: 767px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

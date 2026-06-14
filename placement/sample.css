@@ -1,0 +1,28 @@
+body{
+    background-color: violet;
+    
+}
+
+button:hover{
+    background-color: green;
+    border: 0px;
+    padding: 10px;
+    
+}
+button,video{
+ margin-right: 20px;
+ margin-left: 10px;
+ margin-top: 15px;
+ margin-bottom: 25px;
+}
+ .grid-container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 04px;
+        margin-bottom: 20px;
+          
+        
+ }
+ .grid-container {
+            grid-template-columns: repeat(2, 1fr);
+        }
