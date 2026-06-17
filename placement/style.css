@@ -21,7 +21,7 @@ nav a {
 }
 
 /* Desktop Navbar */
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
     nav {
         flex-direction: row;
         justify-content: center;
@@ -32,15 +32,14 @@ nav a {
 /* Image */
 img {
     width: 300px;
-    border-radius: 20px; /* Change to 50px for even roll number */
+    border-radius: 20px; 
 }
 
 /* Video */
 video {
     width: 50vw;
-    padding: 100px;
-    background-color: purple; /* Blue/Green/Purple based on roll number */
-}
+    padding: 20px;
+    background-color: purple; 
 
 /* Table */
 table {
